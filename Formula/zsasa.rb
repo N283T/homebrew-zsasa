@@ -2,25 +2,25 @@ class Zsasa < Formula
   desc "Fast Solvent Accessible Surface Area (SASA) calculator"
   homepage "https://n283t.github.io/zsasa/"
   license "MIT"
-  version "0.12.1"
+  version "0.13.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/N283T/zsasa/releases/download/v#{version}/zsasa-#{version}-macos-aarch64"
-      sha256 "dc62fcd3f4eb0268baee83dd42072d261d034d444f41be95f27121b7f4563ec6"
+      sha256 "146cad1ba4b5df6692168ed231db88e579e0ff0bee73addab19442d9f4534add"
     else
       url "https://github.com/N283T/zsasa/releases/download/v#{version}/zsasa-#{version}-macos-x86_64"
-      sha256 "8d05542341b1af22d4b4e1f53cda59a12ab3d1ffaf2f80c2791e3b0db207f124"
+      sha256 "85a3954e295142a2ca5e1cc9afc29355ab9e5d0e10378a65d3e61243b8e53a16"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/N283T/zsasa/releases/download/v#{version}/zsasa-#{version}-linux-aarch64"
-      sha256 "66fe416990f946c719fbf6d766832e29398f42c0b18113fd6675006abb34621b"
+      sha256 "e0281ac8cb5d68265220c95d742a915a1bcc3ca1a7102c05a3b45327ada8c08f"
     else
       url "https://github.com/N283T/zsasa/releases/download/v#{version}/zsasa-#{version}-linux-x86_64"
-      sha256 "0c539d52885c6fe42dfc1cf570f9f31f706780a3f1c60ba73ac95fba0bbd1dde"
+      sha256 "7fe1eb4430496cf1734ecc7271933ff8885062808d5a431699c74e1ad0fbe221"
     end
   end
 
